@@ -1,0 +1,34 @@
+{
+  "name": "atividade_testes_cypress",
+  "version": "1.0.0",
+  "description": "Projeto de testes automatizados com Cypress",
+  "homepage": "https://github.com/TalineFranca/Atividade_Testes_Cypress#readme",
+  "bugs": {
+    "url": "https://github.com/TalineFranca/Atividade_Testes_Cypress/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TalineFranca/Atividade_Testes_Cypress.git"
+  },
+  "license": "ISC",
+  "author": "Taline França",
+  "type": "commonjs",
+  "main": "cypress.config.js",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "cypress:install": "cypress install"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0",
+    "@faker-js/faker": "^8.3.1"
+  }
+}
