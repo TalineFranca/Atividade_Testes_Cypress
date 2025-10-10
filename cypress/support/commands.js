@@ -65,3 +65,10 @@ Cypress.Commands.add('transacao', (tipo, valor) => {
 Cypress.Commands.add('logout', () => {
     cy.getByData('botao-sair').click();
 })
+
+// Comando para fazer login
+Cypress.Commands.add('login', (credencial, senha) => {
+  cy.get('input').first().clear().type(credencial);
+  cy.get('input[type="password"]').clear().type(senha);
+  cy.contains('button', 'Entrar').click();
+});
